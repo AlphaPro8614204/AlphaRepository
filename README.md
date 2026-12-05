@@ -1,4 +1,4 @@
 # AlphaRepository
 This is my First Repo
 <br>
-Author=Apna College
+Author=Apna College - Yes College
